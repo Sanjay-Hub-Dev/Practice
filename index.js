@@ -75,7 +75,7 @@ const posts = [
 ]
 
 
-//Post
+//Post route
 app.get("/posts" , (req , res) => {
     res.render("index.ejs" , { posts });
 });

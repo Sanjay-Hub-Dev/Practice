@@ -74,6 +74,8 @@ const posts = [
     }
 ]
 
+
+//Post
 app.get("/posts" , (req , res) => {
     res.render("index.ejs" , { posts });
 });
